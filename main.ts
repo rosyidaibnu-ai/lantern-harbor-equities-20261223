@@ -2,6 +2,9 @@
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
 // this sandbox runs with no network and env_secrets: false.
+// Lantern Harbor Equities is our entry for predicted-stocks-week-01: the sandbox side
+// only copies PREDICTED.json, the proof of the bot's orders and claim on predicted.gg,
+// into the output folder, while the live trading strategy itself runs in node/bot.mjs.
 
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
